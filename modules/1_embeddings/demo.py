@@ -40,6 +40,7 @@ LEARNING RESOURCES:
 import json
 import numpy as np              # For numerical operations on embedding vectors
 import os
+from pathlib import Path
 from openai import OpenAI       # OpenAI API client for generating embeddings
 from sklearn.metrics.pairwise import cosine_similarity  # Measure similarity between vectors
 import matplotlib.pyplot as plt # For visualizing embeddings
@@ -96,7 +97,8 @@ print(f"Embedding dimension: {embedding_dim}")
 # LOAD DATA: Support Tickets
 # =============================================================================
 print("\nLoading support tickets...")
-with open('../../data/synthetic_tickets.json', 'r') as f:
+data_path = Path(__file__).resolve().parents[2] / 'data' / 'synthetic_tickets.json'
+with open(data_path, 'r', encoding='utf-8') as f:
     tickets = json.load(f)
 print(f"Loaded {len(tickets)} support tickets")
 
