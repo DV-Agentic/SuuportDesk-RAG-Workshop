@@ -162,7 +162,12 @@ Keep this to ~15 lines if you simplify printing.
 - What's the similarity between "authentication failed" and "login rejected"?
 - What's the similarity between "authentication failed" and "database timeout"?
 - Does this prove embeddings understand meaning, not just keywords?
-
+0.778  'User authentication failed...' vs 'Login credentials rejected...'
+0.545  'User authentication failed...' vs 'Cannot sign in to account...'
+0.447  'User authentication failed...' vs 'Database connection timeout...'
+0.570  'Login credentials rejected...' vs 'Cannot sign in to account...'
+0.473  'Login credentials rejected...' vs 'Database connection timeout...'
+0.311  'Cannot sign in to account...' vs 'Database connection timeout...'
 ---
 
 ## Exercise 6: Filter by Category (Medium)
