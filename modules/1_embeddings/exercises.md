@@ -287,7 +287,7 @@ print(f"  Always batch your embeddings in production!")
 ```
 
 **Answer**: How much faster is batching for 5 texts?
-
+Batch is 5.6x faster!
 ---
 
 ## Bonus Exercise: Similarity Matrix Heatmap (Challenge)
