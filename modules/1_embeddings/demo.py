@@ -430,7 +430,11 @@ test_queries = [
     "Database is timing out",
     "Payment not working for foreign customers",
     "App crashes on iPhone",
-    "Emails are not being sent"
+    "Emails are not being sent",
+    "Email notifications not being delivered",
+    "Mobile app crashes on startup",
+    "Payment processing fails for international cards",
+    "Database connection is timing out"
 ]
 
 print("\nTesting semantic search with different queries:")
