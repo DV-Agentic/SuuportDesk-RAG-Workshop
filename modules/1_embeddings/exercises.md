@@ -43,9 +43,13 @@ top_k = 10
 
 **Run the demo and answer**:
 - At what rank does the similarity score drop below 0.5?
+#2
 - Are results #8, #9, #10 still relevant to your query?
+0.2853
+0.2558
+0.2508
 - What's the similarity score of result #10?
-
+0.2508
 ---
 
 ## Exercise 3: Add a Similarity Threshold (Easy)
